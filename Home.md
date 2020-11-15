@@ -25,8 +25,7 @@ The scope of the analysis was to capture as much information as possible about t
   * Several sub-sections might return a match for the same keywords and they are ordered based on the hit importance
   * If you search for _**resolution**_ you get _**Change the resolution of the display**_ which opens Settings app, opens the Display category and focuses the dropdown with the resolutions
   * If you search for _**blue light reduction**_ you get _**Night light**_ which opens Settings app, opens the Display category 
-
-    [![start-menu-search.png](https://i.postimg.cc/65pHLkv9/start-menu-search.png)](https://postimg.cc/kDLF7hsZ)
+    ![](https://imagizer.imageshack.com/img922/7296/sIW9H5.png)
 
 # Configuration file findings
 
@@ -121,4 +120,4 @@ Going the other way around and searching for _**SettingsGroupMicrophoneOptions-2
 In the same parent folder we can find the `Segoe MDL2 Assets` font file under `C:\Windows\SystemResources\Windows.UI.SettingsAppThreshold\SystemSettings\Assets\Fonts`
   * Using the Character Map tool we can find the Night light "Computer Screen" icon at U+E7F4
 
-    [![charmap.png](https://i.postimg.cc/d1h7BJmP/charmap.png)](https://postimg.cc/34HJr5cn)
+    ![](https://imagizer.imageshack.com/img924/9585/ihoBlv.png)
